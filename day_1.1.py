@@ -1,3 +1,4 @@
+'''
 # is used for commenting in python. using comment function/symbol we can explain something that gets ignored during execution & mainly helps during revisiting the code or if anyone else sees the code & understands why was it written. 
 print() # this function is used for displaying something on screen in python & called print function. 
 () # these are called as "parentheses" in python.
@@ -9,3 +10,4 @@ mainly we have 4 escape characters:
 \\ # literally prints the \ into the message. 
 \" # used to print the " into the text or msg.
 \t # used to print the tab space/tab indent into the text or msg.
+'''
